@@ -1,0 +1,214 @@
+/* styles/Users.module.css */
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #eef2f7 100%);
+  min-height: 100vh;
+}
+
+/* Judul halaman */
+.container h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  background: linear-gradient(135deg, #1e293b, #3b82f6);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.userList {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.userList li {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(4px);
+  margin: 0;
+  padding: 0;
+  border-radius: 20px;
+  transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.05),
+    0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.userList li:hover {
+  transform: translateY(-3px) scale(1.01);
+  background: white;
+  box-shadow:
+    0 20px 25px -12px rgba(0, 0, 0, 0.15),
+    0 8px 10px -6px rgba(0, 0, 0, 0.05);
+  border-color: #3b82f6;
+}
+
+.userList li a {
+  display: block;
+  text-decoration: none;
+  padding: 1rem 1.5rem;
+  color: #1f2937;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: color 0.2s ease;
+  border-radius: 20px;
+}
+
+.userList li a:hover {
+  color: #2563eb;
+  background: linear-gradient(
+    90deg,
+    rgba(59, 130, 246, 0.05) 0%,
+    rgba(59, 130, 246, 0.02) 100%
+  );
+}
+
+/* Detail Container */
+.detailContainer {
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 2rem 2rem 2.5rem;
+  background: white;
+  border-radius: 2rem;
+  box-shadow:
+    0 25px 45px -12px rgba(0, 0, 0, 0.25),
+    0 8px 18px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.detailContainer h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  background: linear-gradient(120deg, #0f172a, #1e40af);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  border-left: 5px solid #3b82f6;
+  padding-left: 1rem;
+}
+
+.detailContainer h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.5rem 0;
+  color: #0f172a;
+  display: inline-block;
+  border-bottom: 2px solid #93c5fd;
+  padding-bottom: 0.25rem;
+}
+
+.detailContainer p {
+  margin: 0.6rem 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #2d3a4b;
+  background: #f8fafc;
+  padding: 0.5rem 1rem;
+  border-radius: 14px;
+}
+
+.detailContainer p strong {
+  color: #1e3a8a;
+  font-weight: 600;
+  min-width: 80px;
+  display: inline-block;
+}
+
+/* Alamat & perusahaan khusus */
+.detailContainer p:has(br) {
+  background: #eff6ff;
+  border-left: 4px solid #3b82f6;
+}
+
+/* Link kembali */
+.detailContainer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  padding: 0.7rem 1.5rem;
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  color: white;
+  text-decoration: none;
+  border-radius: 40px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 8px rgba(37, 99, 235, 0.2);
+}
+
+.detailContainer a:hover {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  transform: scale(1.02);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.3);
+  text-decoration: none;
+}
+
+/* Responsif */
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem;
+  }
+  .container h1 {
+    font-size: 1.8rem;
+  }
+  .detailContainer {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+  .detailContainer h1 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Tombol navigasi */
+.navButtons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.navButton {
+  display: inline-block;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 40px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navButton:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.3);
+}
+
+/* Jika ingin membedakan button untuk API (bisa buka tab baru) */
+.navButtonApi {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+.navButtonApi:hover {
+  background: linear-gradient(135deg, #059669, #047857);
+}

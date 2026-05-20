@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 15000000,
+    "category": "Elektronik"
+  },
+  {
+    "id": 2,
+    "name": "Mouse",
+    "price": 150000,
+    "category": "Aksesoris"
+  },
+  {
+    "id": 3,
+    "name": "Keyboard",
+    "price": 350000,
+    "category": "Aksesoris"
+  },
+  {
+    "id": 4,
+    "name": "Monitor 24 inch",
+    "price": 2000000,
+    "category": "Elektronik"
+  }
+]
