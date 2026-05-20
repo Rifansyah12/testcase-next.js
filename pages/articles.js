@@ -8,7 +8,7 @@ export async function getStaticProps() {
     props: {
       articles,
     },
-    revalidate: 60, // (optional) ISR
+    revalidate: 60, 
   };
 }
 

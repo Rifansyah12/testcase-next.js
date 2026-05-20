@@ -205,7 +205,6 @@
   box-shadow: 0 6px 14px rgba(37, 99, 235, 0.3);
 }
 
-/* Jika ingin membedakan button untuk API (bisa buka tab baru) */
 .navButtonApi {
   background: linear-gradient(135deg, #10b981, #059669);
 }
